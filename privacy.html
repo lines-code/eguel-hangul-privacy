@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>개인정보처리방침 — 이글한글</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1410;
+    --ink-soft: #3d3530;
+    --ink-muted: #7a6f68;
+    --paper: #faf8f4;
+    --paper-warm: #f2ede4;
+    --accent: #c0392b;
+    --accent-light: #e8d5d3;
+    --border: #d9d0c5;
+    --section-bg: #ffffff;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background-color: var(--paper);
+    color: var(--ink);
+    line-height: 1.8;
+    font-size: 15px;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 60px 0 50px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 30px,
+      rgba(255,255,255,0.02) 30px,
+      rgba(255,255,255,0.02) 60px
+    );
+  }
+  .header-tag {
+    display: inline-block;
+    font-family: 'Noto Serif KR', serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 4px 12px;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  header h1 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    position: relative;
+    margin-bottom: 12px;
+  }
+  header h1 em {
+    font-style: normal;
+    color: #e8a090;
+  }
+  .header-sub {
+    font-size: 13px;
+    color: rgba(250,248,244,0.55);
+    letter-spacing: 1px;
+    position: relative;
+  }
+  .header-line {
+    width: 40px;
+    height: 2px;
+    background: var(--accent);
+    margin: 20px auto 0;
+    position: relative;
+  }
+
+  /* ── LAYOUT ── */
+  .wrapper {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ── EFFECTIVE DATE BANNER ── */
+  .effective-banner {
+    background: var(--ink-soft);
+    color: var(--paper-warm);
+    text-align: center;
+    font-size: 13px;
+    padding: 12px 24px;
+    letter-spacing: 0.5px;
+  }
+  .effective-banner strong { color: #e8a090; }
+
+  /* ── MAIN CONTENT ── */
+  main {
+    padding: 56px 0 80px;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    background: var(--section-bg);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+  .section:hover {
+    box-shadow: 0 4px 20px rgba(26,20,16,0.07);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 22px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--paper-warm);
+  }
+  .section-num {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-light);
+    border: 1px solid var(--accent);
+    border-radius: 1px;
+    padding: 2px 7px;
+    letter-spacing: 1px;
+    min-width: 36px;
+    text-align: center;
+  }
+  .section-title {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.3px;
+  }
+
+  .section-body {
+    padding: 26px 28px;
+  }
+
+  /* ── TABLE ── */
+  .info-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    margin-top: 4px;
+  }
+  .info-table thead tr {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .info-table thead th {
+    padding: 11px 14px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+  .info-table tbody tr {
+    border-bottom: 1px solid var(--border);
+    transition: background 0.15s;
+  }
+  .info-table tbody tr:last-child { border-bottom: none; }
+  .info-table tbody tr:hover { background: var(--paper-warm); }
+  .info-table td {
+    padding: 12px 14px;
+    vertical-align: top;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+  .info-table td:first-child {
+    font-weight: 500;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  /* ── LIST ── */
+  .styled-list {
+    list-style: none;
+    padding: 0;
+  }
+  .styled-list li {
+    display: flex;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--border);
+    color: var(--ink-soft);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .styled-list li:last-child { border-bottom: none; }
+  .styled-list li::before {
+    content: '—';
+    color: var(--accent);
+    flex-shrink: 0;
+    font-weight: 700;
+    margin-top: 1px;
+  }
+
+  /* ── RETENTION TABLE ── */
+  .retention-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  .retention-table thead tr {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .retention-table th {
+    padding: 11px 14px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+  }
+  .retention-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--ink-soft);
+    vertical-align: middle;
+    line-height: 1.6;
+  }
+  .retention-table tr:last-child td { border-bottom: none; }
+  .retention-table tr:hover td { background: var(--paper-warm); }
+
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 1px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+  .badge-red   { background: var(--accent-light); color: var(--accent); border: 1px solid var(--accent); }
+  .badge-gray  { background: #ece8e3; color: #5a504a; border: 1px solid #ccc6be; }
+  .badge-blue  { background: #d8e8f0; color: #2a5f7a; border: 1px solid #a8c8da; }
+  .badge-green { background: #d9edd9; color: #2a5c2a; border: 1px solid #a8cca8; }
+
+  /* ── INFO CARD ── */
+  .info-card {
+    background: var(--paper-warm);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 1px;
+    padding: 18px 20px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.8;
+  }
+  .info-card + .info-card { margin-top: 12px; }
+
+  /* ── CONTACT BOX ── */
+  .contact-box {
+    background: var(--ink);
+    color: var(--paper-warm);
+    border-radius: 2px;
+    padding: 28px 32px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+  }
+  .contact-item label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(250,248,244,0.45);
+    margin-bottom: 6px;
+  }
+  .contact-item span {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--paper);
+  }
+  .contact-item a {
+    color: #e8a090;
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .contact-item a:hover { text-decoration: underline; }
+
+  /* ── NOTICE ── */
+  .notice-box {
+    background: #fff8e1;
+    border: 1px solid #f0d080;
+    border-left: 3px solid #d4a000;
+    padding: 14px 18px;
+    font-size: 13px;
+    color: #6b5300;
+    border-radius: 1px;
+    margin-top: 8px;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--ink);
+    color: rgba(250,248,244,0.4);
+    text-align: center;
+    padding: 30px;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+  }
+  footer strong { color: rgba(250,248,244,0.7); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .section-header { padding: 18px 18px; }
+    .section-body   { padding: 20px 18px; }
+    .info-table, .retention-table { font-size: 12.5px; }
+    .contact-box { padding: 22px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-tag">PRIVACY POLICY</div>
+  <h1>개인정보처리방침<br><em>이글한글</em></h1>
+  <p class="header-sub">㈜이글한글 | EGeul Hangul</p>
+  <div class="header-line"></div>
+</header>
+
+<div class="effective-banner">
+  본 방침은 <strong>2026년 02월 01일</strong>부터 적용됩니다 &nbsp;·&nbsp; 변경 시 최소 7일 전 공지
+</div>
+
+<main>
+<div class="wrapper">
+
+  <!-- 1. 총칙 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <span class="section-title">총칙</span>
+    </div>
+    <div class="section-body">
+      <div class="info-card">
+        ㈜이글한글(이하 "회사")은 이용자의 개인정보를 중요하게 생각하며, 「개인정보보호법」 및 관련 법령을 준수합니다. 본 방침은 회사가 제공하는 모바일 애플리케이션 및 제반 서비스 이용 시 적용됩니다.
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. 수집하는 개인정보 항목 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <span class="section-title">수집하는 개인정보 항목 및 수집방법</span>
+    </div>
+    <div class="section-body">
+      <p style="font-size:13px;color:var(--ink-muted);margin-bottom:14px;font-weight:500;letter-spacing:0.3px;">▸ 수집 항목</p>
+      <table class="info-table">
+        <thead>
+          <tr>
+            <th>구분</th>
+            <th>수집 항목</th>
+            <th>수집 목적</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge badge-red">필수정보</span></td>
+            <td>이메일, 비밀번호, 닉네임, 기기식별정보<br>(ADID/IDFA 등), 서비스 이용기록</td>
+            <td>계정 생성, 본인 식별, 서비스 제공</td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-gray">선택정보</span></td>
+            <td>학습 목표, 학습 로그, 선호 콘텐츠</td>
+            <td>맞춤형 교육 서비스 제공</td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-blue">결제정보</span></td>
+            <td>결제 내역, 영수증 번호, 스토어 결제 계정</td>
+            <td>유료서비스 이용 및 결제 확인</td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-green">자동수집</span></td>
+            <td>접속기록, 로그인 기록, IP, 오류 로그</td>
+            <td>서비스 품질 개선 및 보안</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p style="font-size:13px;color:var(--ink-muted);margin:22px 0 10px;font-weight:500;letter-spacing:0.3px;">▸ 수집 방법</p>
+      <ul class="styled-list">
+        <li>회원가입 시 직접 입력</li>
+        <li>서비스 이용 과정에서 자동 생성·수집</li>
+        <li>고객센터 문의 과정</li>
+        <li>앱스토어 결제 시스템 (Google Play / Apple App Store)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 3. 이용 목적 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <span class="section-title">개인정보의 이용 목적</span>
+    </div>
+    <div class="section-body">
+      <ul class="styled-list">
+        <li>서비스 제공 및 운영</li>
+        <li>회원 관리 및 본인 확인</li>
+        <li>유료서비스 결제·환불·고객응대</li>
+        <li>서비스 개선 및 오류 분석</li>
+        <li>법령·약관 위반 대응 및 안전한 이용환경 조성</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 4. 보관 및 이용기간 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <span class="section-title">개인정보의 보관 및 이용기간</span>
+    </div>
+    <div class="section-body">
+      <table class="retention-table">
+        <thead>
+          <tr>
+            <th>항목</th>
+            <th>보존 기간</th>
+            <th>근거</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>회원정보</td>
+            <td>탈퇴 시 즉시 삭제</td>
+            <td>이용자 동의 철회</td>
+          </tr>
+          <tr>
+            <td>결제기록</td>
+            <td>5년 보관</td>
+            <td>「전자상거래법」 제6조</td>
+          </tr>
+          <tr>
+            <td>소비자 민원 기록</td>
+            <td>3년 보관</td>
+            <td>「전자상거래법」 제6조</td>
+          </tr>
+          <tr>
+            <td>로그인·접속기록</td>
+            <td>1년 보관</td>
+            <td>「통신비밀보호법」 제15조의2</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 5. 제3자 제공 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <span class="section-title">개인정보의 제3자 제공</span>
+    </div>
+    <div class="section-body">
+      <div class="info-card">
+        회사는 이용자의 개인정보를 원칙적으로 외부에 제공하지 않습니다. 다만 다음의 경우 예외로 합니다.
+      </div>
+      <ul class="styled-list" style="margin-top:14px;">
+        <li>이용자가 사전에 동의한 경우</li>
+        <li>법령에 의해 제출 의무가 발생한 경우 (수사기관의 적법한 요청 등)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 6. 처리위탁 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <span class="section-title">개인정보의 처리위탁</span>
+    </div>
+    <div class="section-body">
+      <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:14px;">회사는 서비스 운영을 위하여 필요한 경우 아래와 같이 위탁할 수 있습니다.</p>
+      <table class="retention-table">
+        <thead>
+          <tr>
+            <th>수탁업체</th>
+            <th>위탁 업무</th>
+            <th>보유 및 이용기간</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>THE PLATFORMS</td>
+            <td>데이터 보관 및 서버 운영</td>
+            <td>위탁계약 종료 시까지</td>
+          </tr>
+          <tr>
+            <td>Google / Apple</td>
+            <td>결제 처리</td>
+            <td>각 스토어 정책에 따름</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 7. 이용자의 권리 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">07</span>
+      <span class="section-title">이용자의 권리와 행사방법</span>
+    </div>
+    <div class="section-body">
+      <ul class="styled-list">
+        <li>개인정보 열람·정정·삭제·처리정지 요구 가능</li>
+        <li>회원 탈퇴 시 모든 데이터 즉시 삭제</li>
+        <li>고객센터를 통해 요청 가능</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 8. 파기절차 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">08</span>
+      <span class="section-title">개인정보의 파기절차 및 방법</span>
+    </div>
+    <div class="section-body">
+      <ul class="styled-list">
+        <li><strong style="color:var(--ink);">파기절차:</strong> &nbsp;목적 달성 시 지체 없이 삭제</li>
+        <li><strong style="color:var(--ink);">파기방법:</strong> &nbsp;복구 불가능한 기술적 방식으로 영구 삭제 (파일 영구삭제, DB 파기)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 9. 기술적·관리적 대책 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">09</span>
+      <span class="section-title">개인정보 보호를 위한 기술적·관리적 대책</span>
+    </div>
+    <div class="section-body">
+      <ul class="styled-list">
+        <li>암호화 저장</li>
+        <li>접근통제 시스템 적용</li>
+        <li>해킹 방지 모니터링</li>
+        <li>관리 직원 대상 보안 교육</li>
+        <li>접속기록 위변조 방지</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 10. 아동 보호 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">10</span>
+      <span class="section-title">아동의 개인정보 보호</span>
+    </div>
+    <div class="section-body">
+      <div class="info-card">
+        회사는 만 14세 미만 아동의 개인정보를 원칙적으로 수집하지 않습니다. 필요할 경우 「개인정보보호법」 제22조에 따라 법정대리인의 동의를 별도로 받습니다.
+      </div>
+    </div>
+  </div>
+
+  <!-- 11. 보호책임자 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">11</span>
+      <span class="section-title">개인정보 보호책임자</span>
+    </div>
+    <div class="section-body">
+      <div class="contact-box">
+        <div class="contact-item">
+          <label>담당자</label>
+          <span>박종칠</span>
+        </div>
+        <div class="contact-item">
+          <label>연락처</label>
+          <span><a href="tel:07077860371">070-7786-0371</a></span>
+        </div>
+        <div class="contact-item">
+          <label>이메일</label>
+          <span><a href="mailto:egeul@naver.com">egeul@naver.com</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 12. 고지 의무 -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">12</span>
+      <span class="section-title">고지 의무</span>
+    </div>
+    <div class="section-body">
+      <div class="notice-box">
+        본 방침은 <strong>2026년 02월 01일</strong>부터 적용됩니다.<br>
+        변경 사항 발생 시 최소 <strong>7일 전</strong> 공지합니다.
+      </div>
+    </div>
+  </div>
+
+</div><!-- /wrapper -->
+</main>
+
+<footer>
+  <strong>㈜이글한글</strong> &nbsp;·&nbsp; 개인정보처리방침 &nbsp;·&nbsp; 시행일: 2026.02.01
+</footer>
+
+</body>
+</html>
